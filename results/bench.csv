@@ -1,0 +1,17 @@
+program,version,cycles,instructions,load_use_stalls,squashed_slots,cycles_per_instruction
+sort,no guess,38734,30421,255,8058,1.273
+crc,no guess,24595,19475,1024,4096,1.263
+strings,no guess,36662,30860,1632,4170,1.188
+matmul,no guess,805525,630375,176,174974,1.278
+sort,backward taken,39697,30421,255,9021,1.305
+crc,backward taken,22553,19475,1024,2054,1.158
+strings,backward taken,39462,30860,1632,6970,1.279
+matmul,backward taken,734494,630375,176,103943,1.165
+sort,2-bit counters,37352,30421,255,6676,1.228
+crc,2-bit counters,22555,19475,1024,2056,1.158
+strings,2-bit counters,35464,30860,1632,2972,1.149
+matmul,2-bit counters,734500,630375,176,103949,1.165
+sort,counters + mul,37352,30421,255,6676,1.228
+crc,counters + mul,22555,19475,1024,2056,1.158
+strings,counters + mul,35464,30860,1632,2972,1.149
+matmul,counters + mul,23843,21847,1392,604,1.091

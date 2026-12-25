@@ -1,0 +1,12 @@
+00000000 _start
+00000034 main
+000000e0 put_char
+000000f8 put_str
+00000120 put_dec
+000001a4 put_hex
+000002ac __mulsi3
+000002d8 memcpy
+00000300 memset
+10000058 __bss_end
+10000058 __bss_start
+10004000 __stack_top
